@@ -3,19 +3,6 @@ import { MoneyExpressCalculator } from "@/components/money-express-calculator"
 export default function Page() {
   return (
     <main className="mx-auto flex min-h-svh w-full max-w-md flex-col px-4 pb-10">
-      {/* Umutwe unyerera (animated marquee header) */}
-      <div className="-mx-4 mb-2 overflow-hidden bg-primary text-primary-foreground shadow-md">
-        <div className="relative mx-auto flex h-10 max-w-md items-center justify-center px-4">
-          <span className="billy-msg-1 absolute inset-0 flex items-center justify-center text-sm font-black uppercase tracking-widest">
-            BILLY MONEY TRANSFER
-          </span>
-          <span className="billy-msg-2 absolute inset-0 flex items-center justify-center px-4 text-center text-xs font-semibold text-balance text-primary-foreground/95">
-            AMAFARANGA YANYU , Priorit&eacute; yacu ! Mubandanye mugira umusi
-            mwiza
-          </span>
-        </div>
-      </div>
-
       {/* Umutwe (Header) */}
       <header className="flex items-center gap-3 py-6">
         <div
@@ -55,7 +42,7 @@ export default function Page() {
             note="Idolari ryo muri Dubai"
           />
           <RateLine
-            pair="1 USD = 5,985 BIF"
+            pair="1 USD = 5,982 BIF"
             note="Idolari ryo mu Burundi"
           />
         </div>
@@ -67,14 +54,14 @@ export default function Page() {
               Igiciro nyamukuru
             </p>
             <p className="text-xl font-extrabold tracking-tight">
-              1 AED = 1,630.79 BIF
+              1 AED = 1,630 BIF
             </p>
           </div>
           <p className="text-right text-xs font-medium text-primary-foreground/80">
             akarorero:
             <br />
             <span className="font-bold text-primary-foreground">
-              100 AED = 163,079 BIF
+              100 AED = 163,000 BIF
             </span>
           </p>
         </div>

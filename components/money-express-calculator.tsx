@@ -4,7 +4,7 @@ import { useMemo, useState } from "react"
 import { ArrowDown, Send } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
-const EXCHANGE_RATE = 1630.79 // 1 AED = 1,630.79 BIF
+const EXCHANGE_RATE = 1630 // 1 AED = 1,630 BIF
 const WHATSAPP_NUMBER = "971552256963"
 
 // Igiciro (fee) kikurikije amafaranga arungitswe (AED) — STRICT brackets
@@ -40,11 +40,11 @@ export function MoneyExpressCalculator() {
   const isFree = amount > 0 && fee === 0
 
   const whatsappHref = useMemo(() => {
-    const message = `Bwakeye BILLY MONEY EXPRESS, Nshaka kurungika ${aed(
+    const message = `Bwakeye Billy , Nshaka kurungika ${aed(
       amount,
-    )} AED mu Burundi. Uwo ndungikiye aronke ${bif(
+    )} AED mu Burundi. Uwo ndungikiye aronka ${bif(
       received,
-    )} BIF. Cayo ndayarihira ${aed(fee)} AED. Yose hamwe ni ${aed(
+    )} BIF. Igiciro ayo ndihiye ni ${aed(fee)} AED. Yose hamwe ni ${aed(
       total,
     )} AED.`
     return `https://wa.me/+${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`
@@ -89,7 +89,7 @@ export function MoneyExpressCalculator() {
         </div>
 
         <span className="text-sm font-semibold text-muted-foreground">
-          Uwo Urungikiye Aronka:
+          Uwo Urungikiye Araronka:
         </span>
         <div className="mt-2 flex items-end justify-between gap-3">
           <span className="text-4xl font-bold tracking-tight text-primary">
@@ -106,7 +106,7 @@ export function MoneyExpressCalculator() {
         >
           Igiciro c&apos;idolari:{" "}
           <span className="font-semibold text-foreground">
-            1 AED = 1,630.79 BIF
+            1 AED = 1,630 BIF
           </span>
         </p>
       </section>
@@ -124,9 +124,9 @@ export function MoneyExpressCalculator() {
             accent={isFree}
           />
           <div className="h-px bg-border" />
-          <Row label="Yose hamwe :" value={`${aed(total)} AED`} emphasize />
+          <Row label="Yose Hamwe:" value={`${aed(total)} AED`} emphasize />
           <Row
-            label="Uwo Urungikiye Aronka:"
+            label="Uwo Urungikiye Araronka:"
             value={`${bif(received)} BIF`}
             emphasize
           />
